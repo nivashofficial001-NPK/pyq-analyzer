@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #ffffff;
+  --surface: #f7f8fa;
+  --surface-hover: #f2f4f7;
+  --ink: #1b1f24;
+  --ink-secondary: #5b636d;
+  --ink-tertiary: #6e7781;
+  --rule: #d9dde2;
+  --rule-strong: #1b1f24;
+  --accent: #1f4e8c;
+  --accent-hover: #163b6b;
+  --highlight-bg: #ffe566;
+  --highlight-ink: #1b1f24;
+  --danger: #9e2a2b;
+  --danger-bg: #fdf3f3;
+}
+
+[data-theme="dark"] {
+  --bg: #101317;
+  --surface: #161a20;
+  --surface-hover: #1d222a;
+  --ink: #eaedf2;
+  --ink-secondary: #9da7b4;
+  --ink-tertiary: #84909f;
+  --rule: #262d38;
+  --rule-strong: #eaedf2;
+  --accent: #74a9ee;
+  --accent-hover: #94bff5;
+  --highlight-bg: #e6c94c;
+  --highlight-ink: #101317;
+  --danger: #f08a8a;
+  --danger-bg: #261618;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: "IBM Plex Sans", "Noto Sans Tamil", ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.font-question {
+  font-family: "Source Serif 4", "Noto Sans Tamil", Georgia, "Times New Roman", serif;
+  font-optical-sizing: auto;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom minimal hairline scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--rule);
+  border-radius: 4px;
+}
+
+@media print {
+  header,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #1b1f24 !important;
+  }
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+}

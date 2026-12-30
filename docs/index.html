@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Question Paper Analyzer — Standalone Android APK &amp; Web App</title>
+    <meta
+      name="description"
+      content="Upload previous year exam question papers, find repeated questions with source proof, and export a ranked study PDF directly on your Android phone."
+    />
+    <link rel="icon" href="./icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#top">
+          <img class="brand-mark" src="./icon.png" alt="PYQ Analyzer icon" />
+          <span>Question Paper Analyzer</span>
+        </a>
+        <div class="nav-actions">
+          <a class="nav-link" href="#screenshots">Screens</a>
+          <a class="nav-link" href="#install">Install</a>
+          <a class="nav-link" href="https://github.com/nivashofficial001-NPK/pyq-analyzer">GitHub</a>
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="container">
+      <section class="masthead">
+        <p class="eyebrow">Standalone Android APK · Next.js Web App · English &amp; Tamil</p>
+        <h1>Show me what gets asked again and again, with proof.</h1>
+        <p class="lead">
+          Upload previous year question papers as PDFs or phone photos. The app extracts every
+          question word-for-word, groups equivalent questions without chain merging, counts distinct
+          papers in plain code, and builds a separate PDF report ranked by what to study first.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="./downloads/PYQ-Analyzer-v1.0.0.apk" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Download Android APK (v1.0.0)
+          </a>
+          <a class="btn" href="https://github.com/nivashofficial001-NPK/pyq-analyzer">View Source on GitHub</a>
+        </div>
+        <p class="meta-note">
+          PYQ-Analyzer-v1.0.0.apk · 8.17 MiB · Runs 100% standalone on Android (no PC or server required) · BYO Gemini API key
+        </p>
+      </section>
+
+      <section class="section">
+        <p class="section-label">Output Format</p>
+        <h2 class="section-title">Designed like an exam reference index</h2>
+        <div class="ledger">
+          <div class="ledger-row">
+            <div class="count-box">
+              <span class="count-num must">5×</span>
+              <span class="count-tag">Must</span>
+            </div>
+            <div class="q-body">
+              <p class="q-title">Explain the TCP three-way handshake.</p>
+              <div class="q-meta">
+                <span class="chip">2021</span>
+                <span class="chip">2022</span>
+                <span class="chip">2023</span>
+                <span class="chip">2024</span>
+                <span class="chip">2025</span>
+                <span>Source page &amp; wording proof attached</span>
+              </div>
+            </div>
+            <div class="q-marks">16 marks</div>
+          </div>
+          <div class="ledger-row">
+            <div class="count-box">
+              <span class="count-num should">3×</span>
+            </div>
+            <div class="q-body">
+              <p class="q-title">Define congestion control.</p>
+              <div class="q-meta">
+                <span class="chip">2021</span>
+                <span class="chip">2023</span>
+                <span class="chip">2025</span>
+                <span>Distinct papers counted in plain code</span>
+              </div>
+            </div>
+            <div class="q-marks">2 marks</div>
+          </div>
+          <div class="ledger-row">
+            <div class="count-box">
+              <span class="count-num">2×</span>
+            </div>
+            <div class="q-body">
+              <p class="q-title">Briefly explain the error control techniques in data link layer.</p>
+              <div class="q-meta">
+                <span class="chip">2021</span>
+                <span class="chip">2025</span>
+                <span>Merge, split, mark not important, undo</span>
+              </div>
+            </div>
+            <div class="q-marks">8 marks</div>
+          </div>
+        </div>
+        <p class="caption">
+          Illustrative layout preview. The yellow highlighter marks only repeated &ldquo;Must study&rdquo; rows.
+          The app never claims a question will appear in the next exam.
+        </p>
+      </section>
+
+      <section class="section" id="screenshots">
+        <p class="section-label">Android App Screenshots</p>
+        <h2 class="section-title">Verified standalone on Android emulator</h2>
+        <div class="screenshots">
+          <figure class="shot-card">
+            <img src="./screenshots/android-home.png" alt="Subjects home screen in light mode" />
+            <figcaption>Subjects index — standalone offline storage with zero server dependency.</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="./screenshots/android-settings.png" alt="On-device Settings screen for Gemini API key and ranking weights" />
+            <figcaption>On-device Settings — enter your own Gemini API key, model names, and scoring weights.</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="./screenshots/android-dark.png" alt="On-device Settings screen in dark mode" />
+            <figcaption>Dark mode — tested palette designed for late-night exam prep.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="install">
+        <p class="section-label">Quick Install</p>
+        <h2 class="section-title">Three steps on any Android phone</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">01</span>
+            <div>
+              <p class="step-title">Download and install the APK</p>
+              <p class="step-desc">
+                Tap <strong>Download Android APK</strong> above, open <code>PYQ-Analyzer-v1.0.0.apk</code>,
+                and allow <em>Install unknown apps</em> when Android asks.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <div>
+              <p class="step-title">Add your Gemini API key in Settings</p>
+              <p class="step-desc">
+                Open the app, tap the top-right gear icon, paste your key, and tap <strong>Save settings</strong>.
+                No API key is hardcoded inside the APK. Your key stays privately on your device.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <div>
+              <p class="step-title">Upload papers and export your study PDF</p>
+              <p class="step-desc">
+                Create a subject, scan photos or upload PDFs, tap <strong>Analyze &amp; build PDF</strong>,
+                then share or save <strong>Repeated PDF</strong> or <strong>Full PDF</strong> offline via Android&rsquo;s share sheet.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section">
+        <div class="grid-2">
+          <div>
+            <p class="section-label">Engineering Rules</p>
+            <h2 class="section-title">Accurate by design</h2>
+            <ul class="spec-list">
+              <li><strong>Exact extraction:</strong> copies wording verbatim and flags illegible text as <code>[unclear]</code>.</li>
+              <li><strong>No chain merging:</strong> candidate pairs are scored with embeddings + judge (<code>same</code> / <code>related</code> / <code>different</code>).</li>
+              <li><strong>Numeric guard:</strong> identical problems with different numbers stay <code>related</code>, not <code>same</code>.</li>
+              <li><strong>Plain-code counts:</strong> repeats count distinct papers only; duplicates in one paper count once.</li>
+              <li><strong>Deterministic ranking:</strong> <code>50% frequency + 25% recency + 25% marks</code> (editable in Settings).</li>
+            </ul>
+          </div>
+          <div>
+            <p class="section-label">Privacy &amp; Architecture</p>
+            <h2 class="section-title">Local first, zero tracking</h2>
+            <ul class="spec-list">
+              <li><strong>Android APK:</strong> Capacitor 8 wrapping <code>mobile-shell/</code>, IndexedDB storage, bundled <code>jsPDF</code>, Filesystem + Share plugins.</li>
+              <li><strong>Web App:</strong> Next.js 15 App Router, TypeScript, Tailwind CSS, Drizzle ORM + built-in <code>node:sqlite</code>.</li>
+              <li><strong>Duplicate protection:</strong> SHA-256 file hash blocks re-uploading the same paper.</li>
+              <li><strong>No hardcoded secrets:</strong> API key is user-provided and never committed to git.</li>
+              <li><strong>Tamil support:</strong> English, Tamil, and mixed scans supported; web Print view gives optimal Tamil Unicode shaping.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container">
+      <span>Question Paper Analyzer · Built by <a href="https://github.com/nivashofficial001-NPK">nivashofficial001-NPK</a></span>
+      <span><a href="./downloads/PYQ-Analyzer-v1.0.0.apk" download>Download APK</a> · <a href="https://github.com/nivashofficial001-NPK/pyq-analyzer">Repository</a></span>
+    </footer>
+
+    <script>
+      const root = document.documentElement;
+      if (localStorage.getItem("pyq_site_theme") === "dark") {
+        root.setAttribute("data-theme", "dark");
+      }
+      document.getElementById("theme-toggle").addEventListener("click", () => {
+        const dark = root.getAttribute("data-theme") !== "dark";
+        root.setAttribute("data-theme", dark ? "dark" : "light");
+        localStorage.setItem("pyq_site_theme", dark ? "dark" : "light");
+      });
+    </script>
+  </body>
+</html>

@@ -3,9 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="./docs/downloads/PYQ-Analyzer-v1.0.0.apk"><strong>Download Android APK (v1.0.0 · 8.17 MiB)</strong></a>
+  <a href="https://github.com/nivashofficial001-NPK/pyq-analyzer/releases/download/v1.0.0/PYQ-Analyzer-v1.0.0.apk"><strong>Download Android APK (v1.0.0 · 8.17 MiB)</strong></a>
   &nbsp;·&nbsp;
   <a href="https://nivashofficial001-npk.github.io/pyq-analyzer/"><strong>GitHub Pages Site</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/nivashofficial001-NPK/pyq-analyzer/releases/tag/v1.0.0"><strong>Release Notes</strong></a>
   &nbsp;·&nbsp;
   <a href="#web-app-quick-start"><strong>Run Web App</strong></a>
 </p>
@@ -27,10 +29,10 @@ No PC, server, or backend setup needed — runs completely on your Android phone
 
 | Build | File | Size | Notes |
 | --- | --- | --- | --- |
-| **v1.0.0 (Debug)** | [`docs/downloads/PYQ-Analyzer-v1.0.0.apk`](./docs/downloads/PYQ-Analyzer-v1.0.0.apk) | `8.17 MiB` | Works offline after adding your Gemini API key in **Settings** |
+| **v1.0.0 (Debug)** | [`PYQ-Analyzer-v1.0.0.apk`](https://github.com/nivashofficial001-NPK/pyq-analyzer/releases/download/v1.0.0/PYQ-Analyzer-v1.0.0.apk) (also in [`docs/downloads/`](./docs/downloads/PYQ-Analyzer-v1.0.0.apk)) | `8.17 MiB` | Works offline after adding your Gemini API key in **Settings** |
 
 ### Install on Android
-1. Download [`PYQ-Analyzer-v1.0.0.apk`](./docs/downloads/PYQ-Analyzer-v1.0.0.apk) on your phone and tap to install (allow **Install unknown apps** when prompted).
+1. Download [`PYQ-Analyzer-v1.0.0.apk`](https://github.com/nivashofficial001-NPK/pyq-analyzer/releases/download/v1.0.0/PYQ-Analyzer-v1.0.0.apk) on your phone and tap to install (allow **Install unknown apps** when prompted).
 2. Open **PYQ Analyzer**, tap the **Settings** gear icon (top right), paste your **Gemini API key**, and tap **Save settings**.
    - Zero API keys are hardcoded inside the APK. Your key stays privately on your device.
 3. Tap **+ New subject** → **Scan photo** or **Upload papers** → **Analyze & build PDF** → export **Repeated PDF** or **Full PDF** directly via Android's share/save sheet.
